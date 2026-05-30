@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>
+Dashboard
+</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<main class="dashboard-shell">
+<section class="dashboard-card">
+<div class="dashboard-topbar">
+<div class="brand-mark small">UL</div>
+<button class="ghost-button" onclick="logout()">
+Logout
+</button>
+</div>
+
+<h1 id="welcome">Welcome</h1>
+<p class="subtext">Your authentication session is active.</p>
+
+<div class="metric-grid">
+<div class="metric">
+<span>Auth</span>
+<strong>Active</strong>
+</div>
+<div class="metric">
+<span>API</span>
+<strong>Connected</strong>
+</div>
+</div>
+
+</section>
+</main>
+
+<div class="page-accent"></div>
+
+<script
+type="module"
+src="script.js">
+</script>
+
+</body>
+</html>
